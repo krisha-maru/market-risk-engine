@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+yfinance
+streamlit
+pytest
+arch   # optional, only for GARCH comparison
