@@ -1,4 +1,7 @@
-# Institutional Market Risk Measurement & Stress Testing Engine
+﻿# Institutional Market Risk Measurement & Stress Testing Engine
+
+**Live dashboard:** https://krisha-maru.github.io/market-risk-engine/
+
 
 Measures how much an INR 10 crore multi-asset portfolio (Indian equities, ETFs, gold, gilt ETF)
 could lose under normal and extreme conditions: VaR (3 methods), Expected Shortfall, EWMA volatility,
